@@ -46,6 +46,19 @@ h2 { color: #1a1a2e; }
 <div class="box" style="text-align:center;">
 <h2>Try This! 👇</h2>
 <button onclick="alert('Hello! arxyx04 ki website me welcome!')" style="padding:12px 25px; background:#00d4ff; color:white; border:none; border-radius:8px; font-size:16px; cursor:pointer;">Click Me</button>
+<div class="box" style="text-align:center;">
+<h2>Dark Mode 🌙</h2>
+<button onclick="myDark()" style="padding:12px 25px; background:#111; color:white; border:none; border-radius:8px; font-size:16px; cursor:pointer;">Dark / Light</button>
+</div>
+<script>
+function myDark() {
+  if (document.body.style.background == 'black') {
+    document.body.style.background = '';
+  } else {
+    document.body.style.background = 'black';
+  }
+}
+</script>
 </div>
 </body>
 </html>
