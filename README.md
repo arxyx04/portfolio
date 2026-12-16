@@ -2,7 +2,10 @@
 
 ## I built GRAN AI 🤖
 My own ChatGPT jaisa AI - khud banaya hai!
+### Frontend Developer | Kanpur, India
 
+### 🛠️ Skills
+HTML | CSS | JavaScript | React | GitHub
 🔗 Live Demo: https://gran-ai-platform-3hgr.bolt.host
 
 ## My Projects
